@@ -6,7 +6,7 @@ public class Innum {
     public String innum(int i,String name){
         String num;
         while(true){
-            IO.print("プレイヤー" + i + "【" + name + "】 のターン(整数３桁)：");
+            IO.print("\nプレイヤー" + i + "【" + name + "】 のターン(整数３桁)：");
             Scanner innum = new Scanner(System.in);
             num = innum.next();
 
